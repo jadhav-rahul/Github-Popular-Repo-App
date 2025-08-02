@@ -1,0 +1,14 @@
+.filter-btn {
+  font-size: 22px;
+  font-family: roboto;
+  background-color: transparent;
+  font-weight: 500;
+  padding: 4px 14px 4px 14px;
+  border: 0px;
+}
+
+.selected-btn {
+  border: solid #0284c7 3px;
+  border-radius: 18px;
+  color: #0284c7;
+}
